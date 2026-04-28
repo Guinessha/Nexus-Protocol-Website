@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nexus-bg: #080B12;
+  --color-nexus-cyan: #00F5FF;
+  --color-nexus-violet: #9B5DE5;
+  --color-nexus-white: #F0F4FF;
+  --color-nexus-muted: #5A6480;
+  --color-nexus-glass: rgba(255, 255, 255, 0.03);
+  --color-nexus-border: rgba(0, 245, 255, 0.15);
+
+  --font-space: var(--font-space-mono);
+  --font-sans: var(--font-dm-sans);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-nexus-bg);
+    color: var(--color-nexus-white);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.text-gradient {
+  background: linear-gradient(to right, var(--color-nexus-cyan), var(--color-nexus-violet));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
